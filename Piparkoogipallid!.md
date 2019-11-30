@@ -10,5 +10,6 @@ Jagasime ülesanded enam-vähem vahelehtede järgi, nii et galerii, ajaloo ja re
 * Google Fonts, Youtube
 * StackOverflow ja teised abistavad veebilehed
 * JavaScripti tutorialid
+* W3schools.com oli hiiglaslik abimees
 # Kõige raskem meie jaoks
 Rene- Veebilehele autoPlay muusika lisamine. Seni minu jaoks ületamatuu probleem.
