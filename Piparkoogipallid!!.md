@@ -9,6 +9,6 @@ Jagasime ülesanded enam-vähem vahelehtede järgi, nii et galerii, ajaloo ja re
 # Kasutatud materjalid
 * Google Fonts, Youtube
 * StackOverflow ja teised abistavad veebilehed
-*JavaScripti tutorialid
+* JavaScripti tutorialid
 # Kõige raskem meie jaoks
 Rene- Veebilehele autoPlay muusika lisamine. Seni minu jaoks ületamatuu probleem.
